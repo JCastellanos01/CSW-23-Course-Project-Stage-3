@@ -291,7 +291,6 @@ img {
   }
 
   #ImageOnAbout {
-    display: block;
     height: 200px;
     width: 35%;
     padding: 0;
@@ -299,7 +298,6 @@ img {
 
   /* Desktop Viewport: Video Styles begin here */
   #video {
-    display: block;
     width: 80%;
     height: 420px;
     margin-left: auto;
