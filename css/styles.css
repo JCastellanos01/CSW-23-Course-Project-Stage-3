@@ -1,0 +1,309 @@
+/* Basic Web Design - CSS Starter File - Correct, Add, Remove code as needed.
+  
+  Instructions:
+  1. Add code to css as needed and link this file to your index.html and about.html files.
+  2. Start by defining your color scheme in the :root section.
+  3. Style the body, header, nav, main, sections, and footer.
+*/
+
+/* ------------------- */
+/* Color and Font Vars */
+/* ------------------- */
+:root {
+  /* Define your color scheme here */
+  --color-primary: #000;   /* Dark color for text and header background*/
+  --color-secondary: #bebbbb; /* Greyish color for background */
+  --color-accent: #178caf; /* An accent color for links/buttons */
+  --color-white: #FFFFFF; /* White color for content blocks */
+  --color-border: #a19a9a; /* Border color for content blocks or HR*/
+
+  /* Define your fonts here */
+  --font-heading: 'Courier New', sans-serif, 'Lucida Sans', 'Gill Sans';
+  --font-body: Verdana, Tahoma, sans-serif, 'Trebuchet MS';
+  --font-footer: 'Segoe UI', Tahoma, sans-serif, Helvetica;
+}
+
+
+/* ------------------- */
+/* Basic Body Styles   */
+/* ------------------- */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ------------------- */
+/* Layout & Sections   */
+/* ------------------- */
+
+
+
+/* Style rules for mobile viewport */
+
+
+/* Header Styles begin here*/
+header {
+  background-color: var(--color-primary);
+  color: var(--color-secondary);
+  padding: 1rem;
+  text-align: center;
+  border-radius: 10%;
+  font-family: var(--font-heading);
+  letter-spacing: 0.2em;
+  /* Sticky header for mobile viewport */
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+}
+
+/* Nav Styles begin here*/
+nav {
+  padding: 1%;
+  margin-bottom: 1%;
+}
+
+nav ul {
+  list-style-type: none;
+  text-align: center;
+  padding: 0; 
+}
+
+nav li {
+  font-size: 1.5em;
+  border-top: 1px solid var(--color-white);
+}
+
+/* Removes the top border for first nav item */
+nav li:first-child {
+  border-top: none;
+}
+
+nav li a {
+  display: block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Main Styles begin here */
+main {
+  /* This centers the main content */
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Section Styles begin here */
+section {
+  margin-bottom: 20px;
+  /* Font Size for Main Content*/
+  font-size: 1.15em;
+  margin-top: 20px;
+}
+
+section ol{
+  padding-left: 20px;
+}
+
+section a {
+  text-decoration: none;
+}
+
+/* Example of a border for a block area */
+.content-block {
+  border: 1px solid var(--color-border);
+  padding: 30px;
+  background-color: var(--color-white);
+  border-radius: 10px;
+  margin-bottom: 2.5em;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Footer Styles begin here */
+footer {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  font-family: var(--font-footer);
+  font-size: 0.85em;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+/* ------------------- */
+/* Content Styling     */
+/* ------------------- */
+
+/* Heading Styles begin here*/
+h1, h2 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 1.65em;
+  margin-top: 0.3em;
+  font-weight: bolder;
+}
+
+header h1 {
+  color: var(--color-white); /* Overriding for the header */
+  line-height: 1;
+  margin: 0.20em;
+  padding: 0.20em;
+  letter-spacing: 0.2em;
+  font-size: 2.8em;
+}
+
+/* Link Styles begin here*/
+a {
+    color: var(--color-accent);
+}
+
+/* Horizontal Rule Styles begin here*/
+hr {
+  height: 2px;
+  background-color: var(--color-border);
+  border: 0;
+}
+
+/* Image Styles begin here*/
+img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: 180px;
+  padding: 10px 0;
+}
+
+#ImageOnAbout {
+  display: block;
+  max-width: 100%;
+  max-height: 180px;
+  padding: 0;
+}
+
+/* Video Styles begin here */
+#video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media Query for Tablet and other mobile devices Viewport */
+@media screen and (min-width: 481px), print {
+
+  /* Tablet Viewport: Style rule for header */
+  header {
+    /* Removes sticky header for tablets and other similar viewports*/
+    position: static;
+  }
+
+  /* Tablet Viewport: Nav Styles begin here */
+  nav li {
+    border-top: none;
+    display: inline-block;
+    border-right: 1px solid var(--color-white);
+  }
+
+  nav li:last-child {
+    border-right: none;
+  }
+
+  nav li a {
+    padding: 0 0.75em;
+  }
+
+  nav li a:first-child {
+    padding-right: 1.2em;
+  }
+
+  /* Tablet Viewport: Section Styles begin here */
+  section ol {
+    margin-left: 3.5%;
+  }
+
+  /* Tablet Viewport: Image Styles begin here */
+  img {
+    width: 70%;
+    height: 200px;
+  }
+
+  #ImageOnAbout {
+    max-height: 200px;
+    width: 60%;
+    padding: 0;
+  }
+
+  /* Tablet Viewport: Video Styles begin here */
+  #video {
+    width: 80%;
+    height: 250px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
+
+/* Media Query for Desktop Viewports */
+@media screen and (min-width: 769px), print {
+
+  /* Desktop Viewport: Header Styles begin here */
+  header {
+    /* Removes sticky header for desktops and larger viewports */
+    position: static;
+  }
+
+  /* Desktop Viewport: Nav Styles begin here */
+  nav {
+    padding: 0;
+    margin-bottom: 0;
+  }
+
+  nav li {
+    display: inline-block;
+    border: none;
+  }
+  
+  nav ul {
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 0 15px;
+  }
+
+  /* Desktop Viewport: Image Styles begin here */
+  img {
+    width: 32%;
+    height: 200px;
+    padding: 10px;
+    box-sizing: border-box;
+    display: inline-block;
+  }
+
+  #ImageOnAbout {
+    display: block;
+    height: 200px;
+    width: 35%;
+    padding: 0;
+  }
+
+  /* Desktop Viewport: Video Styles begin here */
+  #video {
+    display: block;
+    width: 80%;
+    height: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
